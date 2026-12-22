@@ -55,8 +55,8 @@
       </li>
       <li>Run RioLog: Click on the Command Palette and type "WPILib: Start RioLog"</li>
       <li>
-        Import a project: Click on the Command Palette and type "WPILib: Import a WPILib 2025-2026
-        Gradle project"
+        Import a project: Click on the Command Palette and type "WPILib: Import a Gradle project
+        into WPILib 2027"
       </li>
     </ul>
   </div>
